@@ -1,7 +1,3 @@
-# MechNova Arena Atlas — rebuild starter
+# MechNova Arena Atlas
 
-48 roster entries; five ability overviews; search, filters and energy calculator. All numerical stats, images, other categories, public editing and dedicated revision UI are pending. This is a new starter, not an export of the original 465-page project. Verify game data against current game version.
-
-Deploy in Settings → Pages → Deploy from a branch → main → /(root).
-
-Sources: https://mecharena.wiki.gg/wiki/Mechs and https://mech-arena-robot-showdown.fandom.com/wiki/Mechs.
+48 existing mech entries, 57 weapon family profiles, 23 example energy variants, 38 pilots, 14 named maps, 9 weapon class pages, guide sections and A–Z search. Detailed data, visuals, full variants and editing moderation are pending. Source links included. GitHub Pages main/root.
